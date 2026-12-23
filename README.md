@@ -1,8 +1,9 @@
 # SQL-Database-Architecture-Externship-with-Breaking-Games
 
-**Role:** SQL & Database Architecture Externship
-**Company:** [Breaking Games](https://breakinggames.com), an indie board game publisher in Netcong, NJ
-**Tools:** SQLite, DB Browser for SQLite, SQL, Claude, Google Docs
+- **Role:** SQL & Database Architecture Externship
+- **Dates:** November to December 2026
+- **Company:** [Breaking Games](https://breakinggames.com), an indie board game publisher in Netcong, NJ
+- **Tools:** SQLite, DB Browser for SQLite, SQL, Claude, Google Docs
 
 ## Overview
 
