@@ -34,6 +34,24 @@
   table.leaderboard td { padding: 0.75rem; border-top: 1px solid #f0ebe0; }
   .findings { background: #fef8ec; border-left: 4px solid #c97b2a; padding: 1.5rem;
               border-radius: 0 8px 8px 0; }
+  /* KPI cards: five across on wide screens, three then two on medium, two across on phones */
+  .kpi-grid { display: grid; gap: 1rem; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .kpi-value { line-height: 1.2; }
+  @media (max-width: 1199px) {
+    .kpi-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .kpi-grid > .kpi-card { grid-column: span 2; }
+    .kpi-grid > .kpi-card:nth-child(n+4) { grid-column: span 3; }
+  }
+  @media (max-width: 767px) {
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .kpi-grid > .kpi-card, .kpi-grid > .kpi-card:nth-child(n+4) { grid-column: auto; padding: 1rem; }
+    .kpi-grid > .kpi-card:first-child { grid-column: 1 / -1; }
+    .kpi-value { font-size: 1.75rem; }
+    .kpi-label { font-size: 0.75rem; overflow-wrap: anywhere; }
+    table.leaderboard { font-size: 0.85rem; }
+    table.leaderboard th, table.leaderboard td { padding: 0.5rem 0.3rem; }
+    table.leaderboard th { font-size: 0.7rem; letter-spacing: 0; }
+  }
 </style>
 </head>
 <body class="px-6 py-10 max-w-7xl mx-auto">
@@ -54,7 +72,7 @@
      KPI CARDS: Five numbers the team needs to see
      STUDENT: Replace the values with your real numbers from dashboard_metrics.
      ============================================================ -->
-<section class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-10">
+<section class="kpi-grid mb-10">
 
   <div class="kpi-card">
     <!-- KPI 1: Total Revenue -->
@@ -64,7 +82,7 @@
 
   <div class="kpi-card">
     <!-- KPI 2 (custom): Meta vs. Organic Search Conversion -->
-       <div class="kpi-value">0.22%<br><span style="font-size:1.1rem;color:#6b6258;">vs. 0.50% organic</span></div>
+       <div class="kpi-value">0.22%<span style="display:block;font-size:1.1rem;line-height:1.4;color:#6b6258;">vs. 0.50% organic</span></div>
     <div class="kpi-label">&#9733; Meta vs. Organic Search Conversion</div>
   </div>
 
