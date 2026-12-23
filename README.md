@@ -2,7 +2,7 @@
 
 **Role:** SQL & Database Architecture Externship
 **Company:** [Breaking Games](https://breakinggames.com), an indie board game publisher in Netcong, NJ
-**Tools:** SQLite, DB Browser for SQLite, SQL, Claude (AI co-pilot), Google Docs
+**Tools:** SQLite, DB Browser for SQLite, SQL, Claude, Google Docs
 
 ## Overview
 
